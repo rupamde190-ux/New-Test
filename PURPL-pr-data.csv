@@ -1,0 +1,3 @@
+testName,prDay,businessUnit,department,location,prType,priority,itemCode,quantity,estimatedRate,needByDay
+Internal PR - Cisco Nexus,17,Default Business Unit,Head office,Head office,Internal,Medium,CON-SNT-N9KC96-Cisco Nexus,500,1000,29
+,,,,,,,IAV-002-Octane 95,200,1000,20
